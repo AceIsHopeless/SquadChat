@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_deep">#0B0614</color>
+    <color name="overlay_panel">#1A1026</color>
+    <color name="overlay_stroke">#9F7AEA</color>
+    <color name="accent_purple">#8B5CF6</color>
+    <color name="accent_purple_dark">#6D28D9</color>
+    <color name="lavender">#C4B5FD</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_muted">#A99BC7</color>
+    <color name="status_online">#4ADE80</color>
+    <color name="status_connecting">#FBBF24</color>
+    <color name="status_offline">#94A3B8</color>
+    <color name="badge_red">#F43F5E</color>
+</resources>

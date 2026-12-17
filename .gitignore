@@ -1,0 +1,35 @@
+# Android / Gradle build output
+*.iml
+.gradle/
+.kotlin/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE
+.idea/
+.DS_Store
+*.hprof
+
+# Local machine config (SDK path, backend URL and publishable key)
+local.properties
+
+# Signing material: never commit keystores, passwords or signing configs
+*.keystore
+*.jks
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+signing/
+.env
+.env.*
+
+# Tooling scratch
+.freebuff/

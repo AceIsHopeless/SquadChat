@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SquadChat</string>
+
+    <string name="notification_channel_name">Floating overlay</string>
+    <string name="notification_channel_description">Keeps the SquadChat overlay visible above other apps.</string>
+    <string name="notification_title">SquadChat overlay is active</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="notification_action_expand">Open</string>
+
+    <string name="overlay_title">SquadChat</string>
+    <string name="overlay_hint">Message…</string>
+    <string name="overlay_empty">No messages yet</string>
+    <string name="overlay_send">Send message</string>
+    <string name="overlay_expand">Expand overlay</string>
+    <string name="overlay_collapse">Collapse overlay</string>
+    <string name="overlay_minimize">Minimize to bubble</string>
+    <string name="overlay_bubble">Open SquadChat overlay</string>
+    <string name="overlay_send_error">Could not send. Check the connection.</string>
+    <string name="overlay_connection_online">Online</string>
+    <string name="overlay_connection_connecting">Connecting…</string>
+    <string name="overlay_connection_reconnecting">Reconnecting…</string>
+    <string name="overlay_connection_offline">Offline</string>
+    <string name="overlay_connection_error">Connection error</string>
+</resources>
