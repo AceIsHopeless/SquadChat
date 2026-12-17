@@ -33,8 +33,8 @@ Never commit the keystore, signing properties, `local.properties`, or private cr
 1. Update the app version in `app/build.gradle.kts`.
 2. Build and test `app/build/outputs/apk/release/app-release.apk`.
 3. Verify its signature and install it on a device.
-4. Create a GitHub Release with a matching version tag, such as `v1.0.1`, and attach the signed APK.
-5. Update the version, file size, release date, and release link in `docs/index.html`.
+4. Create a GitHub Release with a matching version tag, such as `v1.0.1`, and attach the signed APK as `SquadChat.apk`.
+5. Update the version, file size, release date, APK URL, and release page URL in `docs/config.js`.
 6. Commit and push the website update. GitHub Pages serves the `/docs` folder.
 
 See [Release workflow](RELEASE.md) for the full checklist.

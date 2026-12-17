@@ -22,8 +22,8 @@ Protect both this file and the keystore. Back them up in a secure password manag
 3. Build the signed release APK: `./gradlew :app:assembleRelease`.
 4. Verify it with Android SDK `apksigner verify --verbose app/build/outputs/apk/release/app-release.apk`.
 5. Install and check the APK on a device.
-6. Create a GitHub Release with a new version tag (for example `v1.0.1`) and attach only the verified release APK.
-7. Update the version, APK size, release date and release URL in `docs/index.html`.
+6. Create a GitHub Release with a new version tag (for example `v1.0.1`) and attach only the verified release APK as `SquadChat.apk`.
+7. Update version, APK size, release date, APK URL and release page URL in `docs/config.js`.
 8. Commit and push the source and website changes. GitHub Pages uses `/docs` as its source.
 
 Do not upload debug APKs. Do not commit signing files, `local.properties`, or secret keys.

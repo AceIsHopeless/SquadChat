@@ -8,11 +8,8 @@
   document.getElementById('date').textContent = release.releaseDate;
   download.href = release.apkUrl;
   heroDownload.href = release.apkUrl;
-  if (release.releaseDate === 'Pending verified release') {
-    download.setAttribute('aria-disabled', 'true');
-    heroDownload.setAttribute('aria-disabled', 'true');
-    document.getElementById('download-status').textContent = 'Download link will be active after the verified release.';
-  }
+  document.getElementById('download-status').textContent = `Signed Android release · View ${release.version} release notes`;
+  document.getElementById('download-status').setAttribute('href', release.releaseUrl);
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
